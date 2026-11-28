@@ -587,9 +587,9 @@
         "import"
       ],
       "addedAt": "2026-11-27T00:00:00Z",
-      "version": "1.0.0",
-      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-spotify-account-sync/releases/download/v1.0.0/plugin.zip",
-      "sha256": "0718a79ba8e9dd66b8d90f86660acb7d2635bf19803b7c7ed8a743e07c6828ce"
+      "version": "1.0.1",
+      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-spotify-account-sync/releases/download/v1.0.1/plugin.zip",
+      "sha256": "9041d8a1e461b6db615b1507704596bec72d5a99d57b5fca14b65197e5ec760e"
     },
     {
       "id": "nuclear-plugin-mini-lyrics",
@@ -609,9 +609,9 @@
         "player-bar"
       ],
       "addedAt": "2026-11-27T00:00:00Z",
-      "version": "1.0.0",
-      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-mini-lyrics/releases/download/v1.0.0/plugin.zip",
-      "sha256": "f36cbf9992a47a5df1c7c40ef3083da57dca7d4ad105a657d06b88a80cb0e1dc"
+      "version": "1.0.1",
+      "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-mini-lyrics/releases/download/v1.0.1/plugin.zip",
+      "sha256": "60a2176e1ff6449d48ca3cea6d1157370b75063c9d8d6eea0aba57c9995442d1"
     }
   ],
   "version": 1
