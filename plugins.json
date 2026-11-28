@@ -390,10 +390,10 @@
         "lrclib",
         "media-controls"
       ],
-      "version": "1.9.3",
-      "downloadUrl": "https://github.com/visadaking/nuclear-mini-player/releases/download/v1.9.3/plugin.zip",
+      "version": "1.9.4",
+      "downloadUrl": "https://github.com/visadaking/nuclear-mini-player/releases/download/v1.9.4/plugin.zip",
       "addedAt": "2026-09-06T00:00:00Z",
-      "sha256": "c2092fddc1e117e42ec75c46587b1d85bb052fabc817e8cd4ba8fc53339a3cb5"
+      "sha256": "1323d741e94bc2e0302393bb3c9f3c82178624d9225a9c85fc3d304765a70491"
     },
     {
       "id": "nuclear-plugin-lrclib",
