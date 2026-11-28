@@ -612,6 +612,27 @@
       "version": "1.0.1",
       "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-mini-lyrics/releases/download/v1.0.1/plugin.zip",
       "sha256": "60a2176e1ff6449d48ca3cea6d1157370b75063c9d8d6eea0aba57c9995442d1"
+    },
+    {
+      "id": "nuclear-plugin-personalized-dashboard",
+      "name": "Personalized Dashboard",
+      "description": "Personalized music dashboard built from your playlists, favorites, and listening activity — recommendations, artist shelves, similar artists, mixes, and Forgotten Gem",
+      "author": "ivan-petrovich1",
+      "repo": "ivan-petrovich1/nuclear-plugin-personalized-dashboard",
+      "category": "dashboard",
+      "categories": [
+        "dashboard",
+        "discovery"
+      ],
+      "tags": [
+        "dashboard",
+        "discovery",
+        "recommendations",
+        "for-you",
+        "mixes",
+        "radio"
+      ],
+      "addedAt": "2026-11-28T00:00:00Z"
     }
   ],
   "version": 1
