@@ -55,8 +55,20 @@ jobs:
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      - name: Purge jsDelivr cache
+      - name: Tag release
+        id: tag
         if: ${{ !cancelled() && steps.commit.outputs.changed == 'true' }}
+        run: |
+          major=$(jq -r '.version' plugins.json)
+          tag="${major}.0.$(date +%s)"
+          git tag "$tag"
+          git push origin "$tag"
+          echo "major=$major" >> "$GITHUB_OUTPUT"
+
+      - name: Purge jsDelivr cache
+        if: ${{ !cancelled() && steps.tag.outcome == 'success' }}
         uses: gacts/purge-jsdelivr-cache@v1
         with:
-          url: https://cdn.jsdelivr.net/gh/NuclearPlayer/plugin-registry@master/plugins.json
+          url: |
+            https://cdn.jsdelivr.net/gh/NuclearPlayer/plugin-registry@${{ steps.tag.outputs.major }}/plugins.json
+            https://cdn.jsdelivr.net/gh/NuclearPlayer/plugin-registry@master/plugins.json
