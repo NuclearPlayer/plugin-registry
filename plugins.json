@@ -636,6 +636,26 @@
       "version": "1.1.0",
       "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-personalized-dashboard/releases/download/v1.1.0/plugin.zip",
       "sha256": "e0d4234368c0b130b1ad4561da70018e09f9742eead5683970002b37871b8712"
+    },
+    {
+      "id": "nuclear-mini-player-mobile",
+      "name": "Mini Player Mobile",
+      "description": "Mobile-friendly mini player with synced lyrics, queue/playlists, theme sync, and resilient host-API integration.",
+      "author": "visadaking",
+      "repo": "visadaking/nuclear-mini-player-mobile",
+      "category": "lyrics",
+      "categories": [
+        "lyrics",
+        "other"
+      ],
+      "tags": [
+        "mini-player",
+        "mobile",
+        "lyrics",
+        "synced-lyrics",
+        "queue"
+      ],
+      "addedAt": "2026-12-01T00:00:00Z"
     }
   ],
   "version": 1
