@@ -655,7 +655,10 @@
         "synced-lyrics",
         "queue"
       ],
-      "addedAt": "2026-12-01T00:00:00Z"
+      "addedAt": "2026-12-01T00:00:00Z",
+      "version": "1.0.0-beta.0",
+      "downloadUrl": "https://github.com/visadaking/nuclear-mini-player-mobile/releases/download/v1.0.0-beta.0/plugin.zip",
+      "sha256": "38d98a342d9f2d497cee6c13230a0e428139778c31c3ca47398780b277262207"
     }
   ],
   "version": 1
