@@ -117,10 +117,10 @@
         "dashboard",
         "charts"
       ],
-      "version": "0.2.0",
-      "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-deezer-dashboard/releases/download/v0.2.0/plugin.zip",
+      "version": "0.2.1",
+      "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-deezer-dashboard/releases/download/v0.2.1/plugin.zip",
       "addedAt": "2026-02-19T00:00:00Z",
-      "sha256": "566cd5d2b74449c158f2ae37c69dce6bbb07494abe14c39f725d8b6b0fc940c9"
+      "sha256": "70580ee64f431df7153ea40ba6b79d55ec9c8e5f9d9ba7f8e5ff6a803d90b738"
     },
     {
       "id": "nuclear-plugin-musicbrainz",
