@@ -636,6 +636,21 @@
       "version": "1.1.0",
       "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-plugin-personalized-dashboard/releases/download/v1.1.0/plugin.zip",
       "sha256": "e0d4234368c0b130b1ad4561da70018e09f9742eead5683970002b37871b8712"
+    },
+    {
+      "id": "nuclear-plugin-apple-artwork",
+      "name": "Apple Music Artwork",
+      "description": "High-resolution album artwork and album details from Apple Music / iTunes.",
+      "author": "sonariumapp",
+      "repo": "sonariumapp/nuclear-plugin-apple-artwork",
+      "category": "metadata",
+      "tags": [
+        "artwork",
+        "apple-music",
+        "itunes",
+        "metadata"
+      ],
+      "addedAt": "2026-12-07T00:00:00Z"
     }
   ],
   "version": 1
