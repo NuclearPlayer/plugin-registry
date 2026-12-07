@@ -640,7 +640,7 @@
     {
       "id": "nuclear-plugin-apple-artwork",
       "name": "Apple Music Artwork",
-      "description": "High-resolution album artwork and album details from Apple Music / iTunes.",
+      "description": "high-resolution album artwork and album details from apple music / itunes.",
       "author": "sonariumapp",
       "repo": "sonariumapp/nuclear-plugin-apple-artwork",
       "category": "metadata",
