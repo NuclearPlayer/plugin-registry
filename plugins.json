@@ -163,26 +163,6 @@
       "sha256": "7d02e23e0e402c499e4334431cba2e80779fd6c7f2420de29d13c618916d3a00"
     },
     {
-      "id": "nuclear-plugin-lastfm",
-      "name": "Last.fm",
-      "description": "Scrobble tracks and update Now Playing on your Last.fm profile",
-      "author": "nukeop",
-      "repo": "NuclearPlayer/nuclear-plugin-lastfm",
-      "category": "scrobbling",
-      "categories": [
-        "discovery",
-        "scrobbling"
-      ],
-      "tags": [
-        "lastfm",
-        "scrobbling"
-      ],
-      "version": "0.2.2",
-      "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-lastfm/releases/download/v0.2.2/plugin.zip",
-      "addedAt": "2026-03-04T00:00:00Z",
-      "sha256": "961155e230d7ffbc80ac6d4fc054db23c329d2d10338bd254eb7044450b7898e"
-    },
-    {
       "id": "nuclear-plugin-youtube-playlists",
       "name": "YouTube Playlists",
       "description": "Import YouTube playlists by URL",
@@ -545,7 +525,7 @@
     {
       "id": "nuclear-plugin-subsonic",
       "name": "Subsonic",
-      "description": "Your Subsonic/OpenSubsonic library (Navidrome, Gonic, Airsonic…): search, streaming, lyrics, dashboard, discovery, synced playlists and favorites, scrobbling.",
+      "description": "Your Subsonic/OpenSubsonic library (Navidrome, Gonic, Airsonic\u2026): search, streaming, lyrics, dashboard, discovery, synced playlists and favorites, scrobbling.",
       "author": "cbrunie",
       "repo": "cbrunie/nuclear-plugin-subsonic",
       "category": "streaming",
@@ -616,7 +596,7 @@
     {
       "id": "nuclear-plugin-personalized-dashboard",
       "name": "Personalized Dashboard",
-      "description": "Personalized music dashboard built from your playlists, favorites, and listening activity — recommendations, artist shelves, similar artists, mixes, and Forgotten Gem",
+      "description": "Personalized music dashboard built from your playlists, favorites, and listening activity \u2014 recommendations, artist shelves, similar artists, mixes, and Forgotten Gem",
       "author": "ivan-petrovich1",
       "repo": "ivan-petrovich1/nuclear-plugin-personalized-dashboard",
       "category": "dashboard",
