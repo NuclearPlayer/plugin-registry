@@ -6,6 +6,8 @@ import { strFromU8, unzipSync, type Unzipped } from "fflate";
 import { downloadZip } from "./download";
 import type { Hold, Release } from "./types";
 
+export class CopilotUnavailableError extends Error {}
+
 type Verdict = {
   verdict: "clean" | "suspicious";
   findings: { category: string; description: string }[];
@@ -37,8 +39,9 @@ function parseVerdict(reply: string): Hold | undefined {
 }
 
 function runCopilot(prompt: string): Hold | undefined {
-  return parseVerdict(
-    execFileSync(
+  let reply: string;
+  try {
+    reply = execFileSync(
       "copilot",
       [
         "-s",
@@ -48,8 +51,15 @@ function runCopilot(prompt: string): Hold | undefined {
         "--available-tools=none",
       ],
       { input: prompt, encoding: "utf-8" }
-    )
-  );
+    );
+  } catch (error) {
+    // Copilot is a security gate, not a hard dependency. When it is not
+    // available, skip the plugin for this run instead of failing the workflow.
+    throw new CopilotUnavailableError(
+      `Copilot scan unavailable: ${(error as Error).message}`
+    );
+  }
+  return parseVerdict(reply);
 }
 
 function scanRelease(version: string, zip: Uint8Array): Hold | undefined {
