@@ -566,9 +566,9 @@
         "library"
       ],
       "addedAt": "2026-10-26T00:00:00Z",
-      "version": "0.6.2",
-      "downloadUrl": "https://github.com/cbrunie/nuclear-plugin-subsonic/releases/download/v0.6.2/plugin.zip",
-      "sha256": "d1efdb923d8e107d034361b1934058508b034299f7171006e4c60d9f71d356be"
+      "version": "0.6.3",
+      "downloadUrl": "https://github.com/cbrunie/nuclear-plugin-subsonic/releases/download/v0.6.3/plugin.zip",
+      "sha256": "96d9465a7273b1f0b489b825c90b083f3da613947e775748acd18a810bf6cd2b"
     },
     {
       "id": "nuclear-plugin-spotify-account-sync",
