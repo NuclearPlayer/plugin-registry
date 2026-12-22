@@ -1,4 +1,11 @@
-import { getLatestRelease, hasHoldPullRequest, openHoldPullRequest } from "./lib/github";
+import {
+  getLatestRelease,
+  hasHoldPullRequest,
+  NoPluginAssetError,
+  NoReleaseError,
+  openHoldPullRequest,
+} from "./lib/github";
+import { CopilotUnavailableError } from "./lib/scan";
 import { readRegistry, writeRegistry } from "./lib/registry";
 import { scanReleaseFrom } from "./lib/scan";
 import type { Plugin, PluginRegistry } from "./lib/types";
@@ -30,6 +37,14 @@ async function updatePlugin(registry: PluginRegistry, plugin: Plugin): Promise<U
     console.log(`${plugin.id}: Updated: ${plugin.version ?? "none"} -> ${release.version}`);
     return { plugin: updated, failed: false };
   } catch (err) {
+    if (
+      err instanceof NoReleaseError ||
+      err instanceof NoPluginAssetError ||
+      err instanceof CopilotUnavailableError
+    ) {
+      console.warn(`${plugin.id}: skipped: ${(err as Error).message}`);
+      return { plugin, failed: false };
+    }
     console.error(`${plugin.id}: Failed: ${(err as Error).message}`);
     return { plugin, failed: true };
   }

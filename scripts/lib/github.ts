@@ -2,6 +2,9 @@ import { execFileSync } from "node:child_process";
 import { writeRegistry } from "./registry";
 import type { Hold, Plugin, PluginRegistry, Release } from "./types";
 
+export class NoReleaseError extends Error {}
+export class NoPluginAssetError extends Error {}
+
 type GitHubAsset = {
   name: string;
   label: string | null;
@@ -30,12 +33,24 @@ function holdBranch(id: string, version: string): string {
 }
 
 export function getLatestRelease(repo: string): Release {
-  const release = ghJson<GitHubRelease>(["api", `repos/${repo}/releases/latest`]);
+  let release: GitHubRelease;
+  try {
+    release = ghJson<GitHubRelease>(["api", `repos/${repo}/releases/latest`]);
+  } catch (error) {
+    if (/not found|404/i.test(String(error))) {
+      throw new NoReleaseError(`${repo} has no release`);
+    }
+    throw error;
+  }
+  const asset = release.assets.find(
+    (candidate) => candidate.name === "plugin.zip" || candidate.label === "plugin.zip"
+  );
+  if (!asset) {
+    throw new NoPluginAssetError(`${repo} ${release.tag_name} has no plugin.zip asset`);
+  }
   return {
     version: release.tag_name.replace(/^v/i, ""),
-    downloadUrl: release.assets.find(
-      (asset) => asset.name === "plugin.zip" || asset.label === "plugin.zip"
-    )!.browser_download_url,
+    downloadUrl: asset.browser_download_url,
   };
 }
 
