@@ -659,6 +659,30 @@
       "version": "1.0.0-beta.0",
       "downloadUrl": "https://github.com/ivan-petrovich1/nuclear-mini-player-mobile/releases/download/v1.0.0-beta.0/plugin.zip",
       "sha256": "38d98a342d9f2d497cee6c13230a0e428139778c31c3ca47398780b277262207"
+    },
+    {
+      "id": "nuclear-plugin-jiosaavn",
+      "name": "JioSaavn",
+      "description": "High-quality (up to 320 kbps) streaming from JioSaavn with fast resolution and YouTube fallback. Includes metadata search, album/artist pages, lyrics, playlist import, dashboard, and discovery.",
+      "author": "Sosuke-Kyouma",
+      "repo": "Sosuke-Kyouma/nuclear-plugin-jiosaavn",
+      "category": "streaming",
+      "categories": [
+        "streaming",
+        "metadata",
+        "lyrics",
+        "playlists",
+        "dashboard",
+        "discovery"
+      ],
+      "tags": [
+        "jiosaavn",
+        "saavn",
+        "indian-music",
+        "streaming",
+        "yt-dlp"
+      ],
+      "addedAt": "2026-12-18T00:00:00Z"
     }
   ],
   "version": 1
