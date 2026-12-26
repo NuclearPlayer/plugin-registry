@@ -682,7 +682,10 @@
         "streaming",
         "yt-dlp"
       ],
-      "addedAt": "2026-12-18T00:00:00Z"
+      "addedAt": "2026-12-18T00:00:00Z",
+      "version": "0.1.0",
+      "downloadUrl": "https://github.com/Sosuke-Kyouma/nuclear-plugin-jiosaavn/releases/download/v0.1.0/plugin.zip",
+      "sha256": "501a9ba0020ba33f5de56f0ca9f9c7a3e8dc627fb9fa75382a2b5f46465cbaf2"
     }
   ],
   "version": 1
