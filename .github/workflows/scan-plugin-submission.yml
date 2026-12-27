@@ -9,6 +9,7 @@ jobs:
   scan:
     name: Scan submitted plugins
     runs-on: ubuntu-latest
+    environment: plugin-scan
     permissions:
       contents: read
 
