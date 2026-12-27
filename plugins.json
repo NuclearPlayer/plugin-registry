@@ -702,7 +702,10 @@
         "listening-history",
         "stats"
       ],
-      "addedAt": "2026-12-26T00:00:00Z"
+      "addedAt": "2026-12-26T00:00:00Z",
+      "version": "0.1.1",
+      "downloadUrl": "https://github.com/NuclearPlayer/nuclear-plugin-wrapped/releases/download/v0.1.1/plugin.zip",
+      "sha256": "60d8cef7b54119e8481c58cc1452c6fee3bae62fbcbd0c0666f76c973731b482"
     }
   ],
   "version": 1
